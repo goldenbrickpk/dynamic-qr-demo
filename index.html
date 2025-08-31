@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Two Pages — Single Page Site</title>
+  <style>
+    html,body{margin:0;padding:0;background:#0e1116;}
+    .wrap{max-width:1024px;margin:0 auto;padding:24px}
+    .page{background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.35);margin:24px auto;}
+    .page img{display:block;width:100%;height:auto}
+    @media print{
+      body{background:#fff}
+      .wrap{padding:0;max-width:none}
+      .page{box-shadow:none;margin:0}
+      .page + .page{page-break-before:always}
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="page" id="p4">
+      <img src="page_4.png" alt="Provided design page 1">
+    </section>
+    <section class="page" id="p5">
+      <img src="page_5.png" alt="Provided design page 2">
+    </section>
+  </main>
+</body>
+</html>
